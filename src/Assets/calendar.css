@@ -1,0 +1,35 @@
+.calendar {
+  width: 300px;
+  border: 1px solid #ddd;
+  padding: 12px;
+  font-family: sans-serif;
+}
+
+.calendar-header {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.calendar-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.calendar-cell {
+  padding: 8px;
+  border: 1px solid #eee;
+  text-align: center;
+}
+
+.day-name {
+  font-weight: bold;
+  background: #f7f7f7;
+  font-size: 12px;
+}
+
+.selected {
+  background: #1976d2;
+  color: white;
+  border-radius: 50%;
+}
